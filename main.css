@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nosifer&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Inter", sans-serif;
+
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+
+h3 {
+    font-size: 22px;
+}
+
+
+.lower {
+    display: flex;
+    gap: 775px;
+    margin-top: 30px;
+}
+
+
+
+.wash {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 15px;
+    color: #424242;
+}
+
+
+.header {
+    border-bottom: 3px solid #DEDBDB;
+    padding-bottom: 15px;
+}
+
+
+
+.section {
+    width: 650px;
+    background-color: #fbfafa;
+    margin: auto;
+    border-radius: 50px;
+    border: 1px solid #DEDBDB;
+    margin-top: 46px;
+    padding: 66px 65px;
+
+}
+
+.car {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+h2 {
+    color: #1a1a6b;
+    text-align: center;
+    margin-top: 70px;
+    font-style: bold;
+    font-size: 48px;
+
+}
+
+.right {
+    font-size: 24px;
+    color: #F0400F;
+    font-weight: bold;
+
+}
+
+
+
+h1 {
+    color: #0E0D5D;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.wrap {
+    display: flex;
+    gap: 5px;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+
+
+.tab {
+    flex: 1;
+
+    padding: 10px;
+    cursor: pointer;
+    background: #f5f5f5;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.tab.active {
+    background: white;
+    font-weight: bold;
+    color: black;
+}
+
+
+p{
+    margin-left: 100px;
+}
+
+input {
+
+width: 100%;
+padding: 12px;
+margin: 8px 0;
+border: 1px solid #ddd;
+border-radius: 20px;
+height: 60px;
+font-size: 14px;
+gap: 39px;
+
+}
+
+
+
+
+h4{
+    text-align: center;
+    color: #000000A3;
+    font-size: 24px;
+    padding: 18px;
+}
+
+
+.he{
+    margin-top: 60px;
+    margin-left: 300px;
+}
+
+
+
+.lemon{
+    width: 202px;
+    border-radius: 20px;
+    height: 67px;
+    border: none;
+    background-color: #F69E86;
+    font-size: 24px;
+    font-style: bold;
+    color: white;
+}
